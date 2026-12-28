@@ -1,7 +1,8 @@
 {
 	"@metadata": {
 		"authors": [
-			"AnakngAraw"
+			"AnakngAraw",
+			"Jojit fb"
 		]
 	},
 	"spl-desc": "Nagdaragdag ng isang tatak na <code><nowiki><splist /></nowiki></code> na nagbibigay ng kakayahan sa iyo na magtala ng kabahaging mga pahina",
@@ -23,5 +24,5 @@
 	"spl-subpages-par-default": "Ang ilalabas na teksto sa halip na ang listahan, kung mayroong laman ang talaan. Kapag walang laman, ihaharap ang mensahe ng kamalian (katulad ng \"Ang pahina ay walang maililistang kabahaging mga pahina\"). Kung gatla (\"-\"), ang resulta ay talagang walang laman.",
 	"spl-subpages-par-separator": "Ang tekstong ilalabas sa pagitan ng dalawang mga bagay na panglistahan sa pagkakaton ng kaanyuang \"list\" (at ang bansag nitong \"bar\"). Walang epekto sa ibang mga kaanyuan.",
 	"spl-subpages-par-template": "Ang pangalan ng suleras. Ang suleras ay inilalapat sa bawat isang bagay ng listahan. Ang bagay ay ipinapasa bilang ang unang (hindi napapangalanang) pangangatwiran. Unawain na ang suleras ay hindi nagpapawalang-bisa sa kaanyuan ng listahan. Ang pagkakaanyo o formatting (\"ul\", \"ol\", \"list\") ay inilalapat sa resulta ng suleras.",
-	"spl-subpages-par-links": "Kung totoo, ang mga bagay na panglistahan ay inihaharap bilang mga kawing. Kapag hindi totoo, ang mga bagay na panglistahan ay inihaharap bilang mga teksto lamang talaga. Ang panghuli ay sadyang nakakatulong sa pagpapasa ng mga bagay papasok sa mga suleras para sa karagdagan pang pagpuproseso."
+	"spl-subpages-par-links": "Kung totoo, ang mga bagay na panglistahan ay inihaharap bilang mga link. Kapag hindi totoo, ang mga bagay na panglistahan ay inihaharap bilang mga teksto lamang talaga. Ang panghuli ay sadyang nakakatulong sa pagpapasa ng mga bagay papasok sa mga padron para sa karagdagan pang pagpuproseso."
 }
